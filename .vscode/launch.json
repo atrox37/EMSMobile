@@ -1,0 +1,41 @@
+{
+  // 使用 IntelliSense 了解相关属性。
+  // 悬停以查看现有属性的描述。
+  // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "name": "ems_mobile(my Android)",
+        "request": "launch",
+        "type": "dart",
+        "deviceId": "10AE4N30DP006HG",
+        "flutterMode": "debug",
+        "args": ["--flavor", "dev"]
+      },
+    {
+      "name": "ems_mobile(Android)",
+      "request": "launch",
+      "type": "dart",
+      "deviceId": "emulator-5554",
+      "flutterMode": "debug",
+      "args": ["--flavor", "dev"]
+    },
+    {
+      "name": "ems_mobile",
+      "request": "launch",
+      "type": "dart"
+    },
+    {
+      "name": "ems_mobile (profile mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "profile"
+    },
+    {
+      "name": "ems_mobile (release mode)",
+      "request": "launch",
+      "type": "dart",
+      "flutterMode": "release"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+/* Localized permission strings (English) */
+"NSBluetoothAlwaysUsageDescription" = "Bluetooth is used to connect and manage IoT devices.";
+"NSLocationWhenInUseUsageDescription" = "Location is required to scan for nearby IoT devices.";
+"NSCameraUsageDescription" = "Camera is used for scanning device QR codes.";
+
